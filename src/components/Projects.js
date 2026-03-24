@@ -41,7 +41,6 @@ const projectsData = [
     highlights: [
       'Founded the club and led 60+ social-impact events in schools, NGOs, and special-needs centers',
       'Led cross-functional coordination, managed stakeholders, and drove execution of outreach operations',
-      'Contributed to winning the District Award for Best Club in the Zone by executing 60+ high-impact events within one week',
     ],
   },
   {
@@ -55,7 +54,7 @@ const projectsData = [
     highlights: [
       'Led 150+ social-impact events as Sergeant at Arms and supervised 100+ volunteers, driving outreach for underserved populations',
       'Directed 50+ awareness events as Joint Director and supervised 35+ committee members for efficient execution',
-      '
+      'Contributed to winning the District Award for Best Club in the Zone by executing 60+ high-impact events within one week',
     ],
   },
 ];
