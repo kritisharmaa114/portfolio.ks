@@ -39,7 +39,11 @@ const projectsData = [
     icon: '🤝',
     color: '#FFD700',
     highlights: [
+<<<<<<< HEAD
       'Founded the club and led 60+ social-impact events in schools, NGOs, and special-needs centers',
+=======
+      'Founded the club and led 12+ social-impact events in schools, NGOs, and special-needs centers',
+>>>>>>> 63eb09dfb83159395e31e69d1b7e0c991c17a696
       'Led cross-functional coordination, managed stakeholders, and drove execution of outreach operations',
       'Contributed to winning the District Award for Best Club in the Zone by executing 60+ high-impact events within one week',
     ],
@@ -53,7 +57,11 @@ const projectsData = [
     icon: '👁️',
     color: '#FF1493',
     highlights: [
+<<<<<<< HEAD
       'Led 150+ social-impact events as Sergeant at Arms and supervised 100+ volunteers, driving outreach for underserved populations',
+=======
+      'Led 70+ social-impact events as Sergeant at Arms and supervised 100+ volunteers, driving outreach for underserved populations',
+>>>>>>> 63eb09dfb83159395e31e69d1b7e0c991c17a696
       'Directed 50+ awareness events as Joint Director and supervised 35+ committee members for efficient execution',
       'Coordinated Freshers 2024 event for 200+ students, streamlining communication with 20+ faculty members',
     ],
