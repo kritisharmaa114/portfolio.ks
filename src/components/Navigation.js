@@ -63,7 +63,8 @@ const Navigation = () => {
         <div className="nav-right">
           <motion.a
             className="cta-button"
-            href="https://drive.google.com/file/d/17HeQ4mPsdwvhvqHS1AdI8OxfVkoAPKT-/view"
+            href={`${process.env.PUBLIC_URL}/RESUME_KS.pdf`}
+            download="Kriti_Sharma_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             whileHover={{ scale: 1.05 }}
