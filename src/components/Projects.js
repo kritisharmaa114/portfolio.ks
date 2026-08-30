@@ -3,11 +3,25 @@ import { motion } from 'framer-motion';
 
 const projectsData = [
   {
+    title: 'iWebs Technology',
+    subtitle: 'Full-Stack Development Internship',
+    role: 'Full-Stack Development Intern',
+    location: 'New Delhi, India',
+    date: 'Jun 2026 – Aug 2026',
+    icon: '💼',
+    color: '#39FF14',
+    highlights: [
+      'Implemented end-to-end business workflows for a live production application serving 7 user groups — manufacturers/brands, distributors, and salesmen',
+      'Built front-end and back-end functionality using PHP and web technologies, translating requirements into business logic, data operations, validation, and functional features',
+      'Diagnosed and resolved production issues in a live server environment while coordinating with the team on requirements and debugging, improving reliability and user experience',
+    ],
+  },
+  {
     title: 'BimaFy',
     subtitle: 'AI Insurance Assistant for Rural India',
     role: 'Full-Stack Developer',
     location: 'Delhi, India',
-    date: '2024',
+    date: '2025',
     icon: '🛡️',
     color: '#FF00FF',
     highlights: [
@@ -21,13 +35,26 @@ const projectsData = [
     subtitle: 'MSME Logistics Optimization Platform',
     role: 'Full-Stack Developer',
     location: 'Delhi, India',
-    date: '2024',
+    date: '2025',
     icon: '🚚',
     color: '#00FFFF',
     highlights: [
       'Built a logistics optimization prototype improving operational efficiency by ~30%, addressing MSME pain points like high delivery costs and inefficient supply chains',
       'Developed core modules: onboarding, order placement, real-time tracking, secure payments, and delivery confirmation — reducing manual processing by ~50%',
       'Implemented intelligent logistics-matching algorithms and analytics dashboards to streamline order management and shipment visibility',
+    ],
+  },
+  {
+    title: 'School ERP',
+    subtitle: 'RBAC-Based School Management System',
+    role: 'Full-Stack Developer',
+    location: 'New Delhi, India',
+    date: '2026',
+    icon: '🏫',
+    color: '#FFA500',
+    highlights: [
+      'Designed an RBAC-based ERP for Admin, Teacher, Student, and Parent roles, integrating attendance and fee management workflows for 4 user roles',
+      'Built with React, Node.js, Express.js, and MySQL, applying SQL query optimization and indexing to support 500+ concurrent users with sub-200ms response times',
     ],
   },
   {
@@ -39,8 +66,9 @@ const projectsData = [
     icon: '🤝',
     color: '#FFD700',
     highlights: [
-      'Founded the club and led 60+ social-impact events in schools, NGOs, and special-needs centers',
-      'Led cross-functional coordination, managed stakeholders, and drove execution of outreach operations',
+      'Founded the club and led 70+ social-impact initiatives in schools, NGOs, and special-needs centers',
+      'Coordinated volunteers, stakeholders, outreach, and event execution across the club\u2019s programs',
+      'Contributed to winning the District Award for Best Club in the Zone by executing 60+ high-impact events within one week',
     ],
   },
   {
@@ -52,9 +80,9 @@ const projectsData = [
     icon: '👁️',
     color: '#FF1493',
     highlights: [
-      'Led 150+ social-impact events as Sergeant at Arms and supervised 100+ volunteers, driving outreach for underserved populations',
+      'Led 70+ social-impact events as Sergeant at Arms and supervised 100+ volunteers, driving outreach for underserved populations',
       'Directed 50+ awareness events as Joint Director and supervised 35+ committee members for efficient execution',
-      'Contributed to winning the District Award for Best Club in the Zone by executing 60+ high-impact events within one week',
+      'Coordinated Freshers 2024 event for 200+ students, streamlining communication with 20+ faculty members',
     ],
   },
 ];
@@ -69,7 +97,7 @@ const Projects = () => (
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
       >
-        PROJECTS & EXTRACURRICULARS
+        EXPERIENCE, PROJECTS & LEADERSHIP
       </motion.h2>
 
       <div className="projects-grid">

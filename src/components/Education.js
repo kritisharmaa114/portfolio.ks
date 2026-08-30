@@ -10,7 +10,7 @@ const educationData = [
       'Data Structures & Algorithms · AI/ML Fundamentals · Database Management · Object-Oriented Programming · Web Technologies · Operating Systems · Computer Networks',
     tools: 'Python · C/C++ · Java · JavaScript · React · MySQL · Git · VS Code · ChatGPT · MS Office Suite',
     highlights: [
-      'CGPA: 8.668 — consistently among top performers in the department',
+      'CGPA: 8.845 — consistently among top performers in the department',
       'Built full-stack projects integrating AI/ML, NLP, multilingual voice systems, and real-time logistics algorithms',
       '2nd Runner-Up at NSUT Fintechstico Hackathon (₹20,000 prize); Participated in Smart India Hackathon, Myntra Women Hackathon, Adobe Hackathon',
     ],

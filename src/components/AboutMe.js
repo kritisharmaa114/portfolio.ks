@@ -58,7 +58,7 @@ const AboutMe = () => (
           whileHover={{ scale: 1.02 }}
           transition={{ type: 'spring', stiffness: 300 }}
         >
-
+          {/* Replace kriti-profile.png with your actual photo in /public */}
           <img
             src={`${process.env.PUBLIC_URL}/kriti-profile.png`}
             alt="Kriti Sharma"
@@ -83,21 +83,29 @@ const AboutMe = () => (
             I'm a{' '}
             <span className="highlight">Computer Science</span> student at{' '}
             <span className="highlight">BPIT, New Delhi</span> with a CGPA of{' '}
-            <span className="highlight">8.668</span>, passionate about
-            building technology that solves real problems.
+            <span className="highlight">8.845</span>, passionate about
+            building technology that solves real problems. I recently wrapped up
+            a Full-Stack Development internship at{' '}
+            <span className="highlight">iWebs Technology</span>, shipping features
+            for a live production application used by manufacturers, distributors,
+            and salesmen.
           </p>
           <p className="about-text">
             I've built <span className="highlight">BimaFy</span>, an AI-driven
             insurance platform for rural India using multilingual NLP and WhatsApp
-            integration, and <span className="highlight">MaalSaathi</span>, a
-            logistics optimization tool for MSMEs. I also founded{' '}
+            integration, <span className="highlight">MaalSaathi</span>, a
+            logistics optimization tool for MSMEs, and{' '}
+            <span className="highlight">School ERP</span>, an RBAC-based system
+            handling attendance and fees for 500+ concurrent users. I also founded{' '}
             <span className="highlight">Rotaract Club SAANJH</span> and led
             70+ social-impact events across NGOs, schools, and special-needs centers.
           </p>
           <p className="about-text">
-          I’ve competed in multiple hackathons, earning 2nd Runner-Up at NSUT Fintechstico 🏆. 
-          Naturally curious and driven, I believe technology should empower every community. 
-          When I’m not coding, you’ll find me volunteering, mentoring juniors, or chasing the next challenge.
+            I'm a two-time hackathon competitor (NSUT Fintechstico 2nd Runner-Up 🏆),
+            AI-certified through the Samsung Innovation Campus, curious by nature,
+            and driven by a deep belief that technology should empower every
+            community. Outside of code, I'm either volunteering, mentoring juniors,
+            or hunting for the next hackathon.
           </p>
         </motion.div>
       </div>
