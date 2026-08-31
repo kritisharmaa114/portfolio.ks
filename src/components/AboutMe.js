@@ -6,18 +6,18 @@ const AboutMe = () => (
     <div className="about-background" />
 
     {/* Sparkles */}
-    {[...Array(20)].map((_, i) => (
+    {[...Array(10)].map((_, i) => (
       <motion.div
         key={i}
         className="sparkle-star"
         style={{
           left: `${Math.random() * 100}%`,
           top:  `${Math.random() * 100}%`,
-          fontSize: `${12 + Math.random() * 20}px`,
+          fontSize: `${10 + Math.random() * 14}px`,
         }}
         animate={{
           y: [0, -30, 0],
-          opacity: [0.2, 1, 0.2],
+          opacity: [0.1, 0.5, 0.1],
           scale: [1, 1.3, 1],
           rotate: [0, 180, 360],
         }}
@@ -110,30 +110,6 @@ const AboutMe = () => (
         </motion.div>
       </div>
     </div>
-
-    {/* Cat */}
-    <motion.div
-      className="cats-section"
-      initial={{ opacity: 0 }}
-      whileInView={{ opacity: 1 }}
-      viewport={{ once: true }}
-    >
-      <motion.div
-        className="cute-cat pixel-cat"
-        initial={{ opacity: 0, y: 50, scale: 0.8 }}
-        whileInView={{ opacity: 1, y: 0, scale: 1 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.8, type: 'spring' }}
-        whileHover={{ scale: 1.1, rotate: 5 }}
-      >
-        <motion.img
-          src={`${process.env.PUBLIC_URL}/cat-pixel.png`}
-          alt="Cute pixel cat"
-          animate={{ y: [0, -15, 0] }}
-          transition={{ duration: 2.8, repeat: Infinity, ease: 'easeInOut' }}
-        />
-      </motion.div>
-    </motion.div>
 
     {/* Divider */}
     <motion.div

@@ -97,53 +97,55 @@ const MainPage = () => (
       initial="hidden"
       animate="visible"
     >
-      <div className="hero-text">
-        <motion.span
-          className="greeting"
-          initial={{ opacity: 0, y: -100 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ type: 'spring', stiffness: 50, damping: 12, delay: 0.3, duration: 1.5 }}
-        >
-          Hello, I'm
-        </motion.span>
-        <motion.h1
-          className="name-title"
-          initial={{ opacity: 0, x: -300 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ type: 'spring', stiffness: 40, damping: 15, delay: 0.8, duration: 2 }}
-        >
-          KRITI SHARMA
-        </motion.h1>
-      </div>
+      <div className="hero-row">
+        <div className="hero-text">
+          <motion.span
+            className="greeting"
+            initial={{ opacity: 0, y: -100 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ type: 'spring', stiffness: 50, damping: 12, delay: 0.3, duration: 1.5 }}
+          >
+            Hello, I'm
+          </motion.span>
+          <motion.h1
+            className="name-title"
+            initial={{ opacity: 0, x: -300 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ type: 'spring', stiffness: 40, damping: 15, delay: 0.8, duration: 2 }}
+          >
+            KRITI SHARMA
+          </motion.h1>
+        </div>
 
-      <motion.div
-        className="info-box"
-        variants={{
-          hidden: { opacity: 0, scale: 0.5, rotate: -10 },
-          visible: {
-            opacity: 1, scale: 1, rotate: -1,
-            transition: { type: 'spring', stiffness: 200, damping: 15 },
-          },
-        }}
-        whileHover={{ scale: 1.03, rotate: 0, transition: { type: 'spring', stiffness: 300 } }}
-      >
-        <div className="info-box-header">
-          <span>ABOUT ME</span>
-          <div className="header-dots">
-            <span className="dot red" />
-            <span className="dot yellow" />
-            <span className="dot green" />
+        <motion.div
+          className="info-box"
+          variants={{
+            hidden: { opacity: 0, scale: 0.5, rotate: -10 },
+            visible: {
+              opacity: 1, scale: 1, rotate: -1,
+              transition: { type: 'spring', stiffness: 200, damping: 15 },
+            },
+          }}
+          whileHover={{ scale: 1.03, rotate: 0, transition: { type: 'spring', stiffness: 300 } }}
+        >
+          <div className="info-box-header">
+            <span>ABOUT ME</span>
+            <div className="header-dots">
+              <span className="dot red" />
+              <span className="dot yellow" />
+              <span className="dot green" />
+            </div>
           </div>
-        </div>
-        <div className="info-box-content">
-          <p>
-            A builder and problem-solver who loves turning ideas into real products.
-            I blend CS fundamentals with AI/ML and full-stack development to create
-            solutions that create real-world impact — from fintech to social change.
-          </p>
-          <div className="barcode" />
-        </div>
-      </motion.div>
+          <div className="info-box-content">
+            <p>
+              A builder and problem-solver who loves turning ideas into real products.
+              I blend CS fundamentals with AI/ML and full-stack development to create
+              solutions that create real-world impact — from fintech to social change.
+            </p>
+            <div className="barcode" />
+          </div>
+        </motion.div>
+      </div>
 
       <ScrollIndicator />
     </motion.div>
